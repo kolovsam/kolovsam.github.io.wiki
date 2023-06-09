@@ -1,4 +1,3 @@
-# Website History
 The following is a history of the site from when I first built it as a CS student in college to serve as my resume on the web.
 
 ## Month Date, Year: Version 3.2
