@@ -2,7 +2,7 @@
 This repository is for my personal website: [kolovsam.com](https://kolovsam.com/)
 
 # How I built the site
-The site is built entirely by me using the technical skills I learned from my first job at UMass IT (mostly Git, Googling skills, and sifting through StackOverflow). 
+The site is built entirely by me using the technical skills I learned from my first job at UMass IT (mostly Git, Googling skills, and sifting through StackOverflow). For the full history see the Website History page.
 
 And though it may not be fancy, I am proud to keep maintaining it myself.
 
